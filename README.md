@@ -26,7 +26,7 @@
   <img src="./assets/github-activity.svg" alt="GitHub activity over the last 90 complete UTC days: contributions, commit contributions, pull requests opened, active days, and a daily contribution chart." width="100%">
 </picture>
 
-<sub>Daily snapshot from GitHub's contribution data. Counts reflect the visibility available to the updater. [View source data](./assets/github-activity.json).</sub>
+<!-- <sub>Daily snapshot from GitHub's contribution data. Counts reflect the visibility available to the updater. [View source data](./assets/github-activity.json).</sub> -->
 
 <!-- Visual direction inspired by the Typewriter Intro and Analytics Grid templates:
 https://github.com/beydemirfurkan/awesome-github-profile
